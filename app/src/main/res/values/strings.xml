@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Coffe-Shop</string>
+    <string name="compared_to_arabica_robusta_offers_a_stronger_more_robust_flavor_as_the_name_suggests_pronounced_bitterness_earthy_woody_and_sometimes_rubber_like_notes_less_acidity_higher_caffeine_content_nearly_double_that_of_arabica_fuller_body_and_pronounced_grain_like_aftertaste_the_beans_are_smaller_rounder_and_more_pale_than_arabica_with_a_straight_center_cut">Compared to Arabica, Robusta offers: A stronger, more robust flavor (as the name suggests) Pronounced bitterness Earthy, woody, and sometimes rubber-like notes Less acidity Higher caffeine content (nearly double that of Arabica) Fuller body and pronounced grain-like aftertaste The beans are smaller, rounder, and more pale than Arabica, with a straight center cut</string>
+    <string name="shipping_address">Shipping Address *</string>
+    <string name="product_name">Product Name</string>
+    <string name="delivery_type">Delivery Type</string>
+    <string name="your_phone_number">Your Phone Number *</string>
+    <string name="your_email_address">Your Email Address</string>
+    <string name="your_name">Your Name *</string>
+    <string name="personal_information">Personal Information</string>
+</resources>
